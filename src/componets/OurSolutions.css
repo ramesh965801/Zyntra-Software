@@ -1,0 +1,152 @@
+.solutions {
+  padding: 60px 8%;
+  color: white;
+}
+
+/* Header */
+
+.solutions-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.solutions-header h1 {
+  font-size: 50px;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+/* underline effect */
+
+.solutions-header h1::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg,#6c63ff,#00c6ff);
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%);
+  border-radius: 10px;
+}
+
+.solutions-header p {
+  color: #a0a8c0;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* Cards Layout */
+
+.solutions-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap: 40px;
+}
+
+/* Card */
+
+.solution-card {
+  border-radius: 16px;
+  padding: 40px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.4s;
+}
+
+/* Hover Effect */
+
+.solution-card:hover {
+  transform: translateY(-10px);
+  border-color: #7b61ff;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Icon */
+
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Icon Colors */
+
+.tech {
+  background: linear-gradient(135deg,#6c63ff,#9f7aea);
+}
+
+.web {
+  background: linear-gradient(135deg,#3b82f6,#06b6d4);
+}
+
+.mobile {
+  background: linear-gradient(135deg,#d946ef,#f43f5e);
+}
+
+/* Title */
+
+.solution-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+
+.solution-card p {
+  color: #b5bdd6;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* List */
+
+.solution-card ul {
+  padding-left: 20px;
+}
+
+.solution-card ul li {
+  margin-bottom: 10px;
+  color: #cdd4ee;
+  position: relative;
+  list-style: none;
+}
+
+/* Custom bullet */
+
+.solution-card ul li::before {
+  content: "•";
+  color: #7b61ff;
+  font-size: 22px;
+  position: absolute;
+  left: -15px;
+  top: -2px;
+}
+
+/* Learn More Button */
+
+.learn-btn {
+  margin-top: 20px;
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: none;
+
+  background: linear-gradient(135deg,#6c63ff,#00c6ff);
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.learn-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(108,99,255,0.5);
+}
